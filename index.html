@@ -1,0 +1,106 @@
+<!DOCTYPE html>
+<html lang="fr" data-theme="dark">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Sagbo Jean-Pio · Graphiste designer</title>
+<meta name="description" content="Graphiste designer : logos, identité visuelle, branding, affiches, webdesign et retouche photo.">
+<style id="st">
+:root{--bg:#07050c;--bg2:#0e0a18;--card:#130e20;--tx:#f7f4fc;--mut:#a89fbb;--pr:#8b3dff;--mg:#e02fcf;--bd:#2a2043;--g:linear-gradient(135deg,#7c2dff,#e02fcf);box-sizing:border-box;padding-top:env(safe-area-inset-top,0px);padding-bottom:env(safe-area-inset-bottom,0px)}
+:root[data-theme="light"]{--bg:#faf8ff;--bg2:#f1ecfb;--card:#fff;--tx:#17102a;--mut:#665d7c;--bd:#e0d8f1}
+html{scroll-behavior:smooth;scroll-padding-top:80px}*{box-sizing:border-box}
+body{margin:0;background:var(--bg);color:var(--tx);font:17px/1.6 Georgia,'Times New Roman',serif}
+h1,h2,h3,header,button,select,label,.btn,.k{font-family:system-ui,-apple-system,'Segoe UI',sans-serif}
+header{position:sticky;top:0;z-index:5;display:flex;align-items:center;justify-content:space-between;gap:.6rem;padding:.7rem 1.2rem;background:color-mix(in srgb,var(--bg) 85%,transparent);backdrop-filter:blur(10px);border-bottom:1px solid var(--bd)}
+.logo{font-weight:700;background:var(--g);-webkit-background-clip:text;background-clip:text;color:transparent;text-decoration:none}
+nav{display:flex;gap:1.1rem;align-items:center}nav a{color:var(--tx);text-decoration:none;font:.92rem system-ui}nav a:hover{color:var(--mg)}
+.ctl{display:flex;gap:.4rem}select,.ic{background:var(--card);color:var(--tx);border:1px solid var(--bd);border-radius:10px;padding:.4rem .55rem;font-size:.85rem;cursor:pointer}
+section{max-width:1080px;margin:0 auto;padding:4.2rem 1.2rem}
+.hero{min-height:82vh;display:grid;align-content:center;text-align:center;position:relative;max-width:none;overflow:hidden}
+.hero:before{content:"";position:absolute;width:640px;height:640px;left:50%;top:48%;transform:translate(-50%,-50%);background:radial-gradient(closest-side,rgba(139,61,255,.4),rgba(224,47,207,.12),transparent);z-index:0}
+.hero>*{position:relative}.k{letter-spacing:.2em;text-transform:uppercase;font-size:.78rem;color:var(--mut)}
+h1{font-size:clamp(2.4rem,8vw,5rem);line-height:1.05;margin:.3em 0;background:var(--g);-webkit-background-clip:text;background-clip:text;color:transparent}
+h2{font-size:clamp(1.6rem,4vw,2.3rem);margin:0 0 1.4rem}.lead{color:var(--mut);max-width:620px;margin:0 auto 1.6rem;font-size:1.1rem}
+.btn{display:inline-block;background:var(--g);color:#fff;border:0;border-radius:12px;padding:.75rem 1.4rem;font-weight:600;text-decoration:none;cursor:pointer;font-size:.95rem;box-shadow:0 0 26px rgba(139,61,255,.4)}
+.btn.o{background:none;border:1px solid var(--pr);box-shadow:none;color:var(--tx)}
+.grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(250px,1fr));gap:1rem}
+.card{background:var(--card);border:1px solid var(--bd);border-radius:18px;padding:1.3rem;transition:.25s}.card:hover{border-color:var(--pr);transform:translateY(-3px);box-shadow:0 8px 30px rgba(139,61,255,.18)}
+.card h3{margin:.3rem 0}.card p{margin:0;color:var(--mut);font-size:.95rem}.num{font:700 .8rem system-ui;color:var(--mg)}
+.alt{background:var(--bg2);max-width:none}.alt>div{max-width:1080px;margin:0 auto}
+.about{display:grid;grid-template-columns:200px 1fr;gap:2rem;align-items:center}
+.mono{width:200px;height:200px;border-radius:50%;background:var(--g);display:grid;place-items:center;font:700 3.6rem system-ui;color:#fff;box-shadow:0 0 60px rgba(139,61,255,.5)}
+.empty{border:1px dashed var(--bd);border-radius:18px;padding:2rem;text-align:center;color:var(--mut)}
+form{display:grid;gap:.8rem;max-width:560px}label{display:grid;gap:.3rem;font-size:.85rem;color:var(--mut)}
+input,textarea,select.f{width:100%;background:var(--bg);color:var(--tx);border:1px solid var(--bd);border-radius:10px;padding:.7rem;font:inherit}
+input:focus,textarea:focus{outline:2px solid var(--pr)}.chk{display:flex;gap:.6rem;align-items:flex-start}.chk input{width:auto;margin-top:.3rem}
+#out{display:none;margin-top:1rem;padding:1rem;border:1px solid var(--pr);border-radius:14px;max-width:560px}
+footer{text-align:center;color:var(--mut);padding:2rem 1rem;border-top:1px solid var(--bd);font:.85rem system-ui}
+.card.c{cursor:pointer}#md{position:fixed;inset:0;z-index:20;background:rgba(0,0,0,.72);display:none;align-items:center;justify-content:center;padding:1rem}#md.on{display:flex}#mb{background:var(--card);border:1px solid var(--pr);border-radius:20px;max-width:560px;width:100%;max-height:88vh;overflow:auto;padding:1.5rem;position:relative}#mb img{width:100%;border-radius:12px;margin-bottom:1rem}.x{position:absolute;right:.8rem;top:.6rem}#own{max-width:1080px;margin:1rem auto;padding:1.2rem;border:1px solid var(--mg);border-radius:18px}#own p{color:var(--mut)}
+@media(max-width:720px){nav a{display:none}.about{grid-template-columns:1fr;justify-items:center;text-align:center}.mono{width:140px;height:140px;font-size:2.5rem}}
+</style>
+</head>
+<body>
+<script id="js">
+const BODY=`<header><a class="logo" href="#top" id="lg"></a><nav><a href="#services" data-t="ns"></a><a href="#about" data-t="na"></a><a href="#work" data-t="nw"></a><a href="#contact" data-t="nc"></a></nav><div class="ctl"><select id="lang" aria-label="Langue"><option value="fr">FR</option><option value="en">EN</option><option value="es">ES</option></select><button class="ic" id="th" aria-label="Thème">◐</button></div></header>
+<section class="hero" id="top"><p class="k" data-t="sub"></p><h1 id="nm"></h1><p class="lead" data-t="lead"></p><div><a class="btn" href="#quote" data-t="cta"></a> <a class="btn o" href="#work" data-t="see"></a></div></section>
+<section id="services"><h2 data-t="sh"></h2><div class="grid" id="sg"></div></section>
+<section class="alt" id="about"><div class="about"><div class="mono" id="mo"></div><div><h2 data-t="ah"></h2><p data-t="ap"></p></div></div></section>
+<section id="process"><h2 data-t="ph"></h2><div class="grid" id="pg"></div></section>
+<section class="alt" id="work"><div><h2 data-t="wh"></h2><div class="grid" id="wg"></div></div></section>
+<section id="quote"><h2 data-t="qh"></h2>
+<form id="qf"><label><span data-t="fn"></span><input name="n" required maxlength="120"></label><label><span data-t="fe"></span><input name="e" type="email" required maxlength="200"></label><label><span data-t="fs"></span><select class="f" name="s" id="ss"></select></label><label><span data-t="fm"></span><textarea name="m" rows="4" required maxlength="2000"></textarea></label><label class="chk"><input type="checkbox" required><span data-t="fc"></span></label><button class="btn" data-t="fb"></button></form>
+<div id="out"><p data-t="fr"></p><a class="btn" id="lm" target="_blank" rel="noopener" data-t="fl"></a> <a class="btn o" id="lw" target="_blank" rel="noopener" data-t="fw"></a></div></section>
+<section class="alt" id="contact"><div><h2 data-t="ch"></h2><p data-t="cp"></p><a class="btn" id="cw" target="_blank" rel="noopener">WhatsApp</a> <a class="btn o" id="cm"></a></div></section>
+<div id="md"><div id="mb"></div></div>
+<section id="own" hidden></section>
+<footer><span id="ft"></span></footer>`;document.body.innerHTML=BODY;
+const C={name:"Sagbo Jean-Pio",ini:"SJ",wa:"2290192699832",mail:"credosagbo135@gmail.com",works:/*W*/[]/*E*/};
+const D={
+fr:{ns:"Services",na:"À propos",nw:"Réalisations",nc:"Contact",sub:"Graphiste designer · Branding · Webdesign",lead:"Je conçois des identités visuelles et des supports qui donnent de la valeur à votre marque.",cta:"Demander un devis",see:"Voir les réalisations",sh:"Services",ah:"À propos",ap:"Graphiste designer, je crée logos, identités visuelles, affiches, sites web et supports numériques pour des clients au Bénin et à l’international. Chaque projet est conçu sur mesure, du brief à la livraison.",ph:"Ma méthode",wh:"Réalisations",we:"Mes réalisations seront publiées ici très prochainement.",qh:"Demande de devis",fn:"Nom",fe:"E-mail",fs:"Service souhaité",fm:"Décrivez votre projet",fc:"J’accepte que mes données servent à répondre à ma demande.",fb:"Préparer ma demande",fr:"Votre demande est prête. Choisissez comment l’envoyer :",fl:"Envoyer par e-mail",fw:"Envoyer par WhatsApp",ch:"Contact",cp:"Une question, un projet ? Écrivez-moi.",rq:"Demander ce service",rt:"Tous droits réservés.",
+s:[["Logos et identité visuelle","Un logo et une charte cohérents et mémorables."],["Branding et communication","Une image de marque claire, de la stratégie aux supports."],["Affiches, flyers, banderoles","Des supports imprimés percutants, prêts à imprimer."],["Webdesign et sites web","Des sites modernes, rapides et adaptés au mobile."],["Retouche et photomontage","Des visuels retravaillés avec soin."],["Supports numériques","Contenus pour réseaux sociaux et écrans."]],
+p:[["Brief","Nous définissons vos besoins et vos objectifs."],["Conception","Je crée les premières propositions."],["Validation","Vous donnez vos retours, j’ajuste."],["Livraison","Fichiers finaux prêts à l’emploi."]]},
+en:{ns:"Services",na:"About",nw:"Work",nc:"Contact",sub:"Graphic designer · Branding · Web design",lead:"I design visual identities and materials that add value to your brand.",cta:"Request a quote",see:"See my work",sh:"Services",ah:"About",ap:"As a graphic designer, I create logos, visual identities, posters, websites and digital materials for clients in Benin and worldwide. Every project is tailor-made, from brief to delivery.",ph:"My process",wh:"Work",we:"My work will be published here very soon.",qh:"Request a quote",fn:"Name",fe:"E-mail",fs:"Service needed",fm:"Describe your project",fc:"I agree that my data is used to answer my request.",fb:"Prepare my request",fr:"Your request is ready. Choose how to send it:",fl:"Send by e-mail",fw:"Send via WhatsApp",ch:"Contact",cp:"A question, a project? Get in touch.",rq:"Request this service",rt:"All rights reserved.",
+s:[["Logos and visual identity","A consistent, memorable logo and brand guide."],["Branding and communication","A clear brand image, from strategy to materials."],["Posters, flyers, banners","Striking print materials, print-ready."],["Web design and websites","Modern, fast, mobile-friendly websites."],["Retouching and photo montage","Carefully reworked visuals."],["Digital materials","Content for social media and screens."]],
+p:[["Brief","We define your needs and goals."],["Design","I create the first proposals."],["Review","You give feedback, I adjust."],["Delivery","Final files, ready to use."]]},
+es:{ns:"Servicios",na:"Sobre mí",nw:"Trabajos",nc:"Contacto",sub:"Diseñador gráfico · Branding · Diseño web",lead:"Diseño identidades visuales y soportes que dan valor a su marca.",cta:"Pedir presupuesto",see:"Ver trabajos",sh:"Servicios",ah:"Sobre mí",ap:"Como diseñador gráfico, creo logotipos, identidades visuales, carteles, sitios web y soportes digitales para clientes en Benín y en todo el mundo. Cada proyecto es a medida, del brief a la entrega.",ph:"Mi método",wh:"Trabajos",we:"Mis trabajos se publicarán aquí muy pronto.",qh:"Pedir presupuesto",fn:"Nombre",fe:"Correo electrónico",fs:"Servicio deseado",fm:"Describa su proyecto",fc:"Acepto que mis datos se usen para responder a mi solicitud.",fb:"Preparar mi solicitud",fr:"Su solicitud está lista. Elija cómo enviarla:",fl:"Enviar por correo",fw:"Enviar por WhatsApp",ch:"Contacto",cp:"¿Una pregunta, un proyecto? Escríbame.",rq:"Pedir este servicio",rt:"Todos los derechos reservados.",
+s:[["Logotipos e identidad visual","Un logotipo y una guía coherentes y memorables."],["Branding y comunicación","Una imagen de marca clara, de la estrategia a los soportes."],["Carteles, flyers, pancartas","Soportes impresos impactantes, listos para imprimir."],["Diseño web y sitios web","Sitios modernos, rápidos y adaptados al móvil."],["Retoque y fotomontaje","Imágenes retocadas con cuidado."],["Soportes digitales","Contenidos para redes sociales y pantallas."]],
+p:[["Brief","Definimos sus necesidades y objetivos."],["Diseño","Creo las primeras propuestas."],["Revisión","Usted opina, yo ajusto."],["Entrega","Archivos finales listos para usar."]]}};
+const $=i=>document.getElementById(i),esc=s=>String(s).replace(/[&<>"]/g,c=>({"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;"}[c]));
+let L="fr";try{L=localStorage.getItem("lg")||(/^(en|es)/.test(navigator.language)?navigator.language.slice(0,2):"fr")}catch(e){}
+function go(){const t=D[L];document.documentElement.lang=L;$("lang").value=L;
+document.querySelectorAll("[data-t]").forEach(e=>e.textContent=t[e.dataset.t]);
+$("lg").textContent=C.name;$("nm").textContent=C.name;$("mo").textContent=C.ini;
+$("sg").innerHTML=t.s.map((s,i)=>`<div class="card c" onclick="svc(${i})"><span class="num">0${i+1}</span><h3>${esc(s[0])}</h3><p>${esc(s[1])}</p></div>`).join("");
+$("pg").innerHTML=t.p.map((s,i)=>`<div class="card"><span class="num">0${i+1}</span><h3>${esc(s[0])}</h3><p>${esc(s[1])}</p></div>`).join("");
+$("ss").innerHTML=t.s.map(s=>`<option>${esc(s[0])}</option>`).join("");
+$("wg").innerHTML=C.works.length?C.works.map((w,i)=>`<div class="card c" onclick="wk(${i})">${w.img?`<img src="${esc(w.img)}" alt="${esc(w.title)}" style="width:100%;border-radius:12px">`:""}<h3>${esc(w.title)}</h3><p>${esc(w.cat)}</p></div>`).join(""):`<p class="empty" style="grid-column:1/-1">${t.we}</p>`;
+$("cw").href="https://wa.me/"+C.wa;$("cm").href="mailto:"+C.mail;$("cm").textContent=C.mail;
+$("ft").textContent="© "+new Date().getFullYear()+" "+C.name+". "+t.rt}
+$("lang").onchange=e=>{L=e.target.value;try{localStorage.setItem("lg",L)}catch(x){}go()};
+$("th").onclick=()=>{const r=document.documentElement;r.dataset.theme=r.dataset.theme=="dark"?"light":"dark"};
+$("qf").onsubmit=e=>{e.preventDefault();const f=new FormData(e.target),b=`${D[L].qh}\n${D[L].fn}: ${f.get("n")}\n${D[L].fe}: ${f.get("e")}\n${D[L].fs}: ${f.get("s")}\n\n${f.get("m")}`;
+$("lm").href=`mailto:${C.mail}?subject=${encodeURIComponent(D[L].qh+" – "+f.get("n"))}&body=${encodeURIComponent(b)}`;
+$("lw").href=`https://wa.me/${C.wa}?text=${encodeURIComponent(b)}`;$("out").style.display="block";$("out").scrollIntoView({block:"center"})};
+document.addEventListener("click",e=>{const a=e.target.closest('a[href^="#"]');if(!a)return;const t=document.getElementById(a.getAttribute("href").slice(1));if(t){e.preventDefault();t.scrollIntoView({behavior:"smooth"});$("md").classList.remove("on")}});
+const mod=h=>{$("mb").innerHTML='<button class="ic x" onclick="$(\'md\').classList.remove(\'on\')">✕</button>'+h;$("md").classList.add("on")};
+$("md").onclick=e=>{if(e.target.id=="md")e.target.classList.remove("on")};
+const svc=i=>{const s=D[L].s[i];mod(`<h3>${esc(s[0])}</h3><p>${esc(s[1])}</p><a class="btn" href="#quote" onclick="$('ss').selectedIndex=${i}">${D[L].rq}</a>`)};
+const wk=i=>{const w=C.works[i];mod(`${w.img?`<img src="${esc(w.img)}" alt="${esc(w.title)}">`:""}<h3>${esc(w.title)}</h3><p class="k">${esc(w.cat)}</p><p>${esc(w.desc||"")}</p>`)};
+const say=m=>{const r=$("om");if(r)r.textContent=m};
+async function pub(w){const a=await claude.use("artifact");if(!a)throw{code:"not_granted"};
+const js=$("js").textContent.replace(/\/\*W\*\/[\s\S]*?\/\*E\*\//,()=>"/*W*/"+JSON.stringify(w).replace(/</g,"\\u003c")+"/*E*/");
+return a.publish('<!DOCTYPE html>\n<html lang="fr" data-theme="dark">\n<head>\n<meta charset="utf-8">\n<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">\n<title>Sagbo Jean-Pio · Graphiste designer</title>\n<meta name="description" content="Graphiste designer : logos, identité visuelle, branding, affiches, webdesign et retouche photo.">\n<style id="st">'+$("st").textContent+'</style>\n</head>\n<body>\n<script id="js">'+js+'<\/script>\n</body>\n</html>')}
+const fail=x=>{const c=x&&x.code;say(c=="not_writer"||c=="not_granted"||c=="not_declared"?"Seul le propriétaire du site peut publier : ouvrez le lien depuis votre compte Claude.":c=="too_large"?"Le site est trop lourd : supprimez ou allégez des images.":"Échec de la publication, réessayez.")};
+const del=i=>{say("Publication…");pub(C.works.filter((_,j)=>j!=i)).catch(fail)};
+async function own(){const o=$("own");if(location.hash!="#owner"){o.hidden=true;return}o.hidden=false;
+const ok=window.claude&&await claude.use("artifact");
+if(!ok){o.innerHTML="<p>La gestion des réalisations fonctionne depuis votre compte Claude (propriétaire du site).</p>";return}
+o.innerHTML=`<h2>Espace propriétaire</h2><p>Ajoutez une réalisation : elle apparaît pour tous vos visiteurs après publication.</p><form id="of"><label>Titre<input name="t" required maxlength="120"></label><label>Catégorie<select class="f" name="c">${D.fr.s.map(s=>`<option>${esc(s[0])}</option>`).join("")}</select></label><label>Description<textarea name="d" rows="3" maxlength="600"></textarea></label><label>Image<input name="i" type="file" accept="image/*" required></label><button class="btn">Publier la réalisation</button></form><p id="om"></p><h3>Réalisations publiées (${C.works.length})</h3>${C.works.map((w,i)=>`<p>${esc(w.title)} <button class="ic" onclick="del(${i})">Supprimer</button></p>`).join("")}`;
+$("of").onsubmit=e=>{e.preventDefault();const f=new FormData(e.target),r=new FileReader();say("Publication…");
+r.onload=()=>{const im=new Image();im.onload=()=>{const k=Math.min(1,900/Math.max(im.width,im.height)),c=document.createElement("canvas");c.width=im.width*k;c.height=im.height*k;c.getContext("2d").drawImage(im,0,0,c.width,c.height);
+pub(C.works.concat([{title:f.get("t"),cat:f.get("c"),desc:f.get("d"),img:c.toDataURL("image/jpeg",.78)}])).catch(fail)};im.onerror=()=>say("Image illisible.");im.src=r.result};r.readAsDataURL(f.get("i"))}}
+window.addEventListener("hashchange",own);
+go();own();
+</script>
+</body>
+</html>
